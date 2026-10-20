@@ -1,12 +1,12 @@
 ---
 name: agnes-image
-description: Generate images with the Agnes Image 2.1 Flash model and save them into the blog's images directory
-trigger: When the user wants to generate an image with Agnes (text-to-image or image-to-image), create a cover image for a post, or call the agnes-image-2.1-flash model
+description: Generate images with the agnes-image-2.5-flash model and save them into the blog's images directory
+trigger: When the user wants to generate an image with Agnes (text-to-image or image-to-image), create a cover image for a post, or call the agnes-image-2.5-flash model
 ---
 
 # Agnes Image Skill
 
-Generate images with **Agnes Image 2.1 Flash** (`agnes-image-2.1-flash`) and save them under `source/images/<slug>/` so they can be referenced from a blog post.
+Generate images with **agnes-image-2.5-flash** and save them under `source/images/<slug>/` so they can be referenced from a blog post.
 
 Both **text-to-image** and **image-to-image** are supported through the same endpoint. Output is captured as Base64 and decoded to disk so the file survives even if the hosted URL expires.
 
@@ -123,7 +123,7 @@ Build the JSON safely with `jq -n` so prompts with quotes/newlines don't break s
 ```bash
 # IMAGES_JSON is the JSON literal "null" for text-to-image, or a JSON array for image-to-image
 jq -n \
-  --arg model "agnes-image-2.1-flash" \
+  --arg model "agnes-image-2.5-flash" \
   --arg prompt "$PROMPT" \
   --arg size "$SIZE" \
   --argjson images "$IMAGES_JSON" \
@@ -142,7 +142,7 @@ Send it:
 
 ```bash
 curl --max-time 360 -sS \
-  -X POST https://apihub.agnes-ai.com/v1/images/generations \
+  -X POST https://api.agnes-ai.cn/v1/images/generations \
   -H "Authorization: Bearer $AGNES_API_KEY" \
   -H "Content-Type: application/json" \
   -d @/tmp/agnes-payload.json \
@@ -167,7 +167,7 @@ fi
 jq -r '.data[0].b64_json' /tmp/agnes-response.json | base64 -d > "$RAW_PATH"
 ```
 
-The model returns a PNG, typically 1–2 MB and oversized (e.g. 1152×864 even when `size` was `800x600` — `agnes-image-2.1-flash` treats `size` as an aspect-ratio hint, not a hard constraint). Write it to a temporary `<name>.png` first, then compress it in Step 6.
+The model returns a PNG, typically 1–2 MB and oversized (e.g. 1152×864 even when `size` was `800x600` — `agnes-image-2.5-flash` treats `size` as an aspect-ratio hint, not a hard constraint). Write it to a temporary `<name>.png` first, then compress it in Step 6.
 
 Clean up the temp payload and response files after a successful write (they may contain the prompt; the response contains the image).
 
@@ -275,13 +275,13 @@ Offer to run `npm run build` to verify the post still builds. Don't run it witho
    Wrong:
 
    ```json
-   { "model": "agnes-image-2.1-flash", "prompt": "...", "response_format": "url" }
+   { "model": "agnes-image-2.5-flash", "prompt": "...", "response_format": "url" }
    ```
 
    Right:
 
    ```json
-   { "model": "agnes-image-2.1-flash", "prompt": "...", "extra_body": { "response_format": "url" } }
+   { "model": "agnes-image-2.5-flash", "prompt": "...", "extra_body": { "response_format": "url" } }
    ```
 
 2. **Do not send `tags: ["img2img"]`.** Image-to-image is implied by the presence of `extra_body.image`.
@@ -295,11 +295,11 @@ Offer to run `npm run build` to verify the post still builds. Don't run it witho
 ### 1. Text-to-image → URL
 
 ```bash
-curl https://apihub.agnes-ai.com/v1/images/generations \
+curl https://api.agnes-ai.cn/v1/images/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-image-2.1-flash",
+    "model": "agnes-image-2.5-flash",
     "prompt": "A luminous floating city above a misty canyon at sunrise, cinematic realism",
     "size": "1024x768",
     "extra_body": { "response_format": "url" }
@@ -310,11 +310,11 @@ curl https://apihub.agnes-ai.com/v1/images/generations \
 ### 2. Text-to-image → Base64
 
 ```bash
-curl https://apihub.agnes-ai.com/v1/images/generations \
+curl https://api.agnes-ai.cn/v1/images/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-image-2.1-flash",
+    "model": "agnes-image-2.5-flash",
     "prompt": "A clean product photo of a glass cube on a white studio background",
     "size": "1024x768",
     "return_base64": true
@@ -325,11 +325,11 @@ curl https://apihub.agnes-ai.com/v1/images/generations \
 ### 3. Image-to-image (URL input → URL output)
 
 ```bash
-curl https://apihub.agnes-ai.com/v1/images/generations \
+curl https://api.agnes-ai.cn/v1/images/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-image-2.1-flash",
+    "model": "agnes-image-2.5-flash",
     "prompt": "Transform the scene into a rain-soaked cyberpunk night with neon reflections while preserving the original composition and main subject layout",
     "size": "1024x768",
     "extra_body": {
@@ -342,11 +342,11 @@ curl https://apihub.agnes-ai.com/v1/images/generations \
 ### 4. Image-to-image (Data URI input → Base64 output)
 
 ```bash
-curl https://apihub.agnes-ai.com/v1/images/generations \
+curl https://api.agnes-ai.cn/v1/images/generations \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-image-2.1-flash",
+    "model": "agnes-image-2.5-flash",
     "prompt": "Make the object matte black while preserving the original composition",
     "size": "1024x768",
     "extra_body": {
@@ -376,16 +376,16 @@ curl https://apihub.agnes-ai.com/v1/images/generations \
 
 ## Quick Reference
 
-| Item             | Value                                                    |
-| ---------------- | -------------------------------------------------------- |
-| Endpoint         | `POST https://apihub.agnes-ai.com/v1/images/generations` |
-| Model            | `agnes-image-2.1-flash`                                  |
-| Auth env var     | `AGNES_API_KEY`                                          |
-| Default size     | `800x600`                                                |
-| Default save dir | `source/images/<slug>/` (inferred, confirmed)            |
-| Compressor       | `cwebp` > `magick` > `sips` -> `.jpg` (auto-detect)      |
-| Auto-insert      | Yes, at IDE selection end or user-specified line         |
-| Default timeout  | 360s                                                     |
-| URL output path  | `data[0].url`                                            |
-| Base64 path      | `data[0].b64_json`                                       |
-| Docs             | <https://agnes-ai.com/doc/agnes-image-21-flash>          |
+| Item             | Value                                                |
+| ---------------- | ---------------------------------------------------- |
+| Endpoint         | `POST https://api.agnes-ai.cn/v1/images/generations` |
+| Model            | `agnes-image-2.5-flash`                              |
+| Auth env var     | `AGNES_API_KEY`                                      |
+| Default size     | `800x600`                                            |
+| Default save dir | `source/images/<slug>/` (inferred, confirmed)        |
+| Compressor       | `cwebp` > `magick` > `sips` -> `.jpg` (auto-detect)  |
+| Auto-insert      | Yes, at IDE selection end or user-specified line     |
+| Default timeout  | 360s                                                 |
+| URL output path  | `data[0].url`                                        |
+| Base64 path      | `data[0].b64_json`                                   |
+| Docs             | <https://agnes-ai.com/doc/agnes-image-25-flash>      |

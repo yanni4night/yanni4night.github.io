@@ -1,12 +1,12 @@
 ---
 name: agnes-video
-description: Generate videos with the Agnes Video v2.0 model and embed them into blog posts
+description: Generate videos with the agnes-video-2.5-flash model and embed them into blog posts
 trigger: When the user wants to generate a video with Agnes (text-to-video, image-to-video, multi-image video, or keyframe animation)
 ---
 
 # Agnes Video Skill
 
-Generate videos with **Agnes Video v2.0** (`agnes-video-v2.0`) and embed them into blog posts as `<video>` tags. Videos are saved under `source/images/<slug>/` so they can be referenced from a blog post.
+Generate videos with **agnes-video-2.5-flash** and embed them into blog posts as `<video>` tags. Videos are saved under `source/images/<slug>/` so they can be referenced from a blog post.
 
 ## Prerequisites
 
@@ -168,7 +168,7 @@ Build the JSON safely with `jq -n`:
 ```bash
 # For Text-to-Video
 jq -n \
-  --arg model "agnes-video-v2.0" \
+  --arg model "agnes-video-2.5-flash" \
   --arg prompt "$PROMPT" \
   --argjson width "$WIDTH" \
   --argjson height "$HEIGHT" \
@@ -186,7 +186,7 @@ jq -n \
 # For Image-to-Video (add image field — raw base64, NOT data URI)
 # $IMAGE_B64 should be the raw base64 string from: base64 -i "$LOCAL_FILE" | tr -d '\n'
 jq -n \
-  --arg model "agnes-video-v2.0" \
+  --arg model "agnes-video-2.5-flash" \
   --arg prompt "$PROMPT" \
   --argjson width "$WIDTH" \
   --argjson height "$HEIGHT" \
@@ -207,7 +207,7 @@ jq -n \
 # $IMAGES_JSON should be a JSON array of raw base64 strings (NOT data URIs)
 # e.g. '["raw_b64_1", "raw_b64_2"]'
 jq -n \
-  --arg model "agnes-video-v2.0" \
+  --arg model "agnes-video-2.5-flash" \
   --arg prompt "$PROMPT" \
   --argjson width "$WIDTH" \
   --argjson height "$HEIGHT" \
@@ -238,7 +238,7 @@ Send the creation request:
 
 ```bash
 curl --max-time 120 -sS \
-  -X POST https://apihub.agnes-ai.com/v1/videos \
+  -X POST https://api.agnes-ai.cn/v1/videos \
   -H "Authorization: Bearer $AGNES_API_KEY" \
   -H "Content-Type: application/json" \
   -d @/tmp/agnes-video-payload.json \
@@ -273,7 +273,7 @@ while [ $ELAPSED -lt $MAX_WAIT ]; do
   ELAPSED=$((ELAPSED + INTERVAL))
 
   RESPONSE=$(curl -sS --max-time 30 \
-    "https://apihub.agnes-ai.com/v1/videos/$TASK_ID" \
+    "https://api.agnes-ai.cn/v1/videos/$TASK_ID" \
     -H "Authorization: Bearer $AGNES_API_KEY" 2>/dev/null)
 
   STATUS=$(echo "$RESPONSE" | jq -r '.status // empty')
@@ -408,11 +408,11 @@ Offer to run `npm run build` to verify the post still builds. Don't run it witho
 ### 1. Text-to-Video
 
 ```bash
-curl -X POST https://apihub.agnes-ai.com/v1/videos \
+curl -X POST https://api.agnes-ai.cn/v1/videos \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "A cinematic shot of a cat walking on the beach at sunset, soft ocean waves, warm golden lighting, realistic motion",
     "height": 768,
     "width": 1152,
@@ -424,11 +424,11 @@ curl -X POST https://apihub.agnes-ai.com/v1/videos \
 ### 2. Image-to-Video
 
 ```bash
-curl -X POST https://apihub.agnes-ai.com/v1/videos \
+curl -X POST https://api.agnes-ai.cn/v1/videos \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "The woman slowly turns around and looks back at the camera, natural facial expression, cinematic camera movement",
     "image": "https://example.com/image.png",
     "num_frames": 121,
@@ -439,11 +439,11 @@ curl -X POST https://apihub.agnes-ai.com/v1/videos \
 ### 3. Multi-Image Video
 
 ```bash
-curl -X POST https://apihub.agnes-ai.com/v1/videos \
+curl -X POST https://api.agnes-ai.cn/v1/videos \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "Create a smooth transformation scene between the two reference images, cinematic lighting, consistent character identity, natural motion",
     "extra_body": {
       "image": [
@@ -459,11 +459,11 @@ curl -X POST https://apihub.agnes-ai.com/v1/videos \
 ### 4. Keyframe Animation
 
 ```bash
-curl -X POST https://apihub.agnes-ai.com/v1/videos \
+curl -X POST https://api.agnes-ai.cn/v1/videos \
   -H "Authorization: Bearer YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "agnes-video-v2.0",
+    "model": "agnes-video-2.5-flash",
     "prompt": "Generate a smooth cinematic transition between the keyframes, maintaining visual consistency and natural camera movement",
     "extra_body": {
       "image": [
@@ -482,14 +482,14 @@ curl -X POST https://apihub.agnes-ai.com/v1/videos \
 ### Recommended: poll by task_id
 
 ```bash
-curl "https://apihub.agnes-ai.com/v1/videos/{task_id}" \
+curl "https://api.agnes-ai.cn/v1/videos/{task_id}" \
   -H "Authorization: Bearer YOUR_API_KEY"
 ```
 
 ### Alternative: poll by video_id
 
 ```bash
-curl "https://apihub.agnes-ai.com/agnesapi?video_id={video_id}" \
+curl "https://api.agnes-ai.cn/agnesapi?video_id={video_id}" \
   -H "Authorization: Bearer YOUR_API_KEY"
 ```
 
@@ -503,7 +503,7 @@ curl "https://apihub.agnes-ai.com/agnesapi?video_id={video_id}" \
   "task_id": "task_YOUR_TASK_ID",
   "video_id": "video_YOUR_VIDEO_ID",
   "object": "video",
-  "model": "agnes-video-v2.0",
+  "model": "agnes-video-2.5-flash",
   "status": "queued",
   "progress": 0,
   "created_at": 1780457477,
@@ -518,13 +518,13 @@ curl "https://apihub.agnes-ai.com/agnesapi?video_id={video_id}" \
 {
   "id": "task_YOUR_TASK_ID",
   "video_id": "video_YOUR_VIDEO_ID",
-  "model": "agnes-video-v2.0",
+  "model": "agnes-video-2.5-flash",
   "object": "video",
   "status": "completed",
   "progress": 100,
   "seconds": "10.0",
   "size": "1280x768",
-  "remixed_from_video_id": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/2026/06/23/video_xxxxxx.mp4",
+  "remixed_from_video_id": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5-flash/2026/06/23/video_xxxxxx.mp4",
   "error": null
 }
 ```
@@ -550,18 +550,18 @@ curl "https://apihub.agnes-ai.com/agnesapi?video_id={video_id}" \
 
 ## Quick Reference
 
-| Item             | Value                                                    |
-| ---------------- | -------------------------------------------------------- |
-| Create endpoint  | `POST https://apihub.agnes-ai.com/v1/videos`             |
-| Poll by task_id  | `GET https://apihub.agnes-ai.com/v1/videos/{task_id}`    |
-| Poll by video_id | `GET https://apihub.agnes-ai.com/agnesapi?video_id={id}` |
-| Model            | `agnes-video-v2.0`                                       |
-| Auth env var     | `AGNES_API_KEY`                                          |
-| Default size     | `width: 1152, height: 768` (16:9)                        |
-| Default duration | `num_frames: 121, frame_rate: 24` (~5 seconds)           |
-| Default save dir | `source/images/<slug>/` (inferred, confirmed)            |
-| Embed tag        | `<video autoplay muted loop playsinline width="600">`    |
-| Poll interval    | 10 seconds                                               |
-| Max wait         | 10 minutes (600 seconds)                                 |
-| num_frames rule  | ≤ 441, must be `8n + 1` (81, 121, 161, 241, 441)         |
-| Docs             | <https://agnes-ai.com/doc/agnes-video-v20>               |
+| Item             | Value                                                 |
+| ---------------- | ----------------------------------------------------- |
+| Create endpoint  | `POST https://api.agnes-ai.cn/v1/videos`              |
+| Poll by task_id  | `GET https://api.agnes-ai.cn/v1/videos/{task_id}`     |
+| Poll by video_id | `GET https://api.agnes-ai.cn/agnesapi?video_id={id}`  |
+| Model            | `agnes-video-2.5-flash`                               |
+| Auth env var     | `AGNES_API_KEY`                                       |
+| Default size     | `width: 1152, height: 768` (16:9)                     |
+| Default duration | `num_frames: 121, frame_rate: 24` (~5 seconds)        |
+| Default save dir | `source/images/<slug>/` (inferred, confirmed)         |
+| Embed tag        | `<video autoplay muted loop playsinline width="600">` |
+| Poll interval    | 10 seconds                                            |
+| Max wait         | 10 minutes (600 seconds)                              |
+| num_frames rule  | ≤ 441, must be `8n + 1` (81, 121, 161, 241, 441)      |
+| Docs             | <https://agnes-ai.com/doc/agnes-video-25-flash>       |
