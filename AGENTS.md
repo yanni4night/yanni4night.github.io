@@ -46,7 +46,7 @@ Skills are authored once in `skills/<name>/SKILL.md` and exposed to every agent 
 | Claude Code                         | `.claude/skills/`   |
 | OpenCode（原生，可选）              | `.opencode/skills/` |
 
-默认只铺开 `.agents/skills` 与 `.claude/skills`：前者是跨 agent 的 Agent Skills 开放标准，后者兼容 Claude Code；OpenCode 两者都读（并原生支持 `.opencode/skills`）。若你的 agent 需要别的目录，把它加进 `scripts/lib/skills.sh` 的 `AGENTS` 再跑一次即可。
+默认只铺开 `.agents/skills` 与 `.claude/skills`：前者是跨 agent 的 Agent Skills 开放标准，后者兼容 Claude Code；OpenCode 两者都读（并原生支持 `.opencode/skills`）。若你的 agent 需要别的目录，把它加进 `bin/lib/skills.sh` 的 `AGENTS` 再跑一次即可。
 
 Available skills:
 
@@ -54,7 +54,7 @@ Available skills:
 - `agnes-image` — generate images with the Agnes image model.
 - `agnes-video` — generate videos with the Agnes video model.
 
-After cloning or pulling, run `bash scripts/sync-skills.sh` to (re)create the symlinks. `bash scripts/check-skills.sh` validates them.
+After cloning or pulling, run `bash bin/sync-skills.sh` to (re)create the symlinks. `bash bin/check-skills.sh` validates them.
 
 ## Environment
 
