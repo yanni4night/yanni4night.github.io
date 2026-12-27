@@ -136,3 +136,65 @@ body {
 .post-body .tabs .tab:hover {
   color: var(--cinnabar);
 }
+
+/* 标签 / 分类 / 分页 / 导航 / 搜索 */
+.post-tag,
+.post-category,
+.tag-link,
+.category-link,
+.post-body .tag-link,
+.post-body .category-link {
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  background: transparent;
+}
+.post-tag:hover,
+.post-category:hover,
+.tag-link:hover,
+.category-link:hover {
+  color: var(--cinnabar);
+  border-color: var(--cinnabar);
+}
+.pagination a,
+.pagination .current {
+  color: var(--ink);
+  background: transparent;
+}
+.pagination a:hover {
+  color: var(--cinnabar);
+}
+.post-nav {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.search-popup,
+.search-input {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+.links-of-author a::before {
+  color: var(--ink-soft);
+}
+.links-of-author a:hover::before {
+  color: var(--cinnabar);
+}
+.post-body .btn,
+.btn {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.btn:hover {
+  color: var(--cinnabar);
+  border-color: var(--cinnabar);
+}
+
+/* 标签云（保留大小渐变，去下划线、hover 朱砂） */
+.tag-cloud a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.tag-cloud a:hover {
+  color: var(--cinnabar);
+}
