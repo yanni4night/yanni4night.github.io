@@ -11,7 +11,6 @@ This is a Hexo static blog site for Yanni4night, deployed to GitHub Pages.
 | `npm run build`    | Build static site into `_site/`       |
 | `npm run server`   | Start local dev server (hot reload)   |
 | `npm run clean`    | Remove generated files (`_site/`)     |
-| `npm run deploy`   | Deploy to `gh-pages` branch via Git   |
 | `npm test`         | Run smoke test (builds then verifies) |
 | `npm run lint`     | ESLint + Prettier check               |
 | `npm run lint:fix` | Auto-fix lint and formatting          |
@@ -63,7 +62,7 @@ After cloning or pulling, run `bash scripts/sync-skills.sh` to (re)create the sy
 
 ## CI/CD
 
-- **Deploy:** Push to `master` triggers GitHub Actions to build and deploy to GitHub Pages (`gh-pages` branch). Managed by `.github/workflows/deploy.yml`.
+- **Deploy:** Push to `master` triggers GitHub Actions to build and deploy to GitHub Pages. This is the only deployment path. Managed by `.github/workflows/deploy.yml`.
 - **PR CI:** Pull requests to `master` run lint and test. Managed by `.github/workflows/ci.yml`.
 - **Dependabot:** Daily minor/patch updates (`.github/dependabot.yml`).
 
