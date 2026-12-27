@@ -9,6 +9,7 @@ cache:
 minify: true
 
 custom_file_path:
+  head: source/_data/head.njk
 
 # ---------------------------------------------------------------
 # Scheme
