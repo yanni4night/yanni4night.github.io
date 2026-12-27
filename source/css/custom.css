@@ -300,3 +300,128 @@ body {
     transition: none !important;
   }
 }
+
+/* 宽屏（侧栏展开）页头修正：去白块、站名贴主列左、去掉割裂竖线 */
+@media (min-width: 1200px) {
+  .site-meta,
+  .site-brand-container,
+  .header {
+    background: transparent;
+  }
+  .site-brand-container {
+    width: 100%;
+  }
+  .site-meta {
+    width: 100%;
+    max-width: 720px;
+    margin: 0;
+    text-align: left;
+  }
+  .sidebar {
+    border-right: none;
+  }
+  .main {
+    border-left: none;
+  }
+}
+
+/* 头像边框收敛 + 宽屏隐藏重复站名 */
+.site-author-image {
+  border: 1px solid var(--line);
+}
+@media (min-width: 1200px) {
+  .site-meta {
+    display: none;
+  }
+}
+
+/* ── 修复轮：按最终审查补高特异性 / 真实类名（reviewer I1–I7 + 相关 Minor） ── */
+
+/* I1 首页/列表标题色 */
+.posts-expand .post-title-link {
+  color: var(--ink);
+}
+.posts-expand .post-title-link:hover {
+  color: var(--cinnabar);
+}
+
+/* I2 代码高亮去彩色（catch-all） */
+.post-body .highlight [class*='hljs-'] {
+  color: var(--ink-soft);
+}
+
+/* I3 侧栏社交蓝点 */
+.links-of-author a::before {
+  background: var(--ink-soft);
+}
+
+/* I4 侧栏真实类名：去灰/浅蓝、hover 朱砂 */
+.sidebar a {
+  color: var(--ink-soft);
+}
+.sidebar .sidebar-nav li {
+  color: var(--ink-soft);
+}
+.sidebar .sidebar-nav li:hover {
+  color: var(--cinnabar);
+}
+.sidebar .post-toc .nav-link {
+  color: var(--ink-soft);
+}
+.sidebar .post-toc .nav .active > a,
+.sidebar .post-toc .nav .active > a:hover {
+  color: var(--cinnabar);
+}
+.sidebar .site-state a {
+  color: var(--ink);
+}
+.sidebar-overview-active .sidebar-nav-overview {
+  color: var(--ink-soft);
+  border-bottom-color: var(--line);
+}
+
+/* I5 代码行号槽去灰底 */
+.post-body .highlight .gutter pre {
+  background: transparent;
+  color: var(--ink-soft);
+}
+
+/* I6 文章标签 / 分类 chip（真实类名） */
+.post-tags a,
+.category-list-link {
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  background: transparent;
+}
+.post-tags a:hover,
+.category-list-link:hover {
+  color: var(--cinnabar);
+  border-color: var(--cinnabar);
+}
+.post-tags {
+  text-align: left;
+}
+
+/* I7 分页当前页去灰底 */
+.pagination .page-number.current {
+  background: transparent;
+  color: var(--cinnabar);
+}
+
+/* Minor：菜单 badge / meta 左对齐 / 侧栏内阴影 / 回顶圆角 */
+.menu-item .badge {
+  background: var(--paper-2);
+  color: var(--ink-soft);
+}
+.post-meta {
+  justify-content: flex-start;
+}
+.sidebar {
+  box-shadow: none;
+}
+.back-to-top {
+  border-radius: 50%;
+}
+.sidebar-toggle:hover .toggle-line {
+  background: var(--ink);
+}
