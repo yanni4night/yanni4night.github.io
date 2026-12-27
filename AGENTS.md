@@ -1,6 +1,8 @@
-# CLAUDE.md
+# AGENTS.md
 
 This is a Hexo static blog site for Yanni4night, deployed to GitHub Pages.
+
+> Cross-agent project guide. This file merges the former `CLAUDE.md` and is read by Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Windsurf, Cline/Roo, Goose and other agents.
 
 ## Key Commands
 
@@ -34,6 +36,30 @@ tags:
 ```
 
 To create a new post: `npx hexo new post "your-title"` — this generates `source/_posts/YYYY-MM-DD-your-title.md` using the scaffold.
+
+## Skills
+
+Skills are authored once in `skills/<name>/SKILL.md` and exposed to every agent through symlinks:
+
+| Agent                               | Skill directory     |
+| ----------------------------------- | ------------------- |
+| Agent Skills 标准（多数现代 agent） | `.agents/skills/`   |
+| Claude Code                         | `.claude/skills/`   |
+| OpenCode（原生，可选）              | `.opencode/skills/` |
+
+默认只铺开 `.agents/skills` 与 `.claude/skills`：前者是跨 agent 的 Agent Skills 开放标准，后者兼容 Claude Code；OpenCode 两者都读（并原生支持 `.opencode/skills`）。若你的 agent 需要别的目录，把它加进 `scripts/sync-skills.sh` 的 `AGENTS` 再跑一次即可。
+
+Available skills:
+
+- `new-post` — interactive wizard to create a new blog post.
+- `agnes-image` — generate images with the Agnes image model.
+- `agnes-video` — generate videos with the Agnes video model.
+
+After cloning or pulling, run `bash scripts/sync-skills.sh` to (re)create the symlinks. `bash scripts/check-skills.sh` validates them.
+
+## Environment
+
+- `AGNES_API_KEY` is required by the Agnes skills. Configure it per agent (for example the OpenCode `settings.json` `env` block or your shell profile). Never commit it or echo it.
 
 ## CI/CD
 

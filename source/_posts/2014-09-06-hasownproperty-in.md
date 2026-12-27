@@ -48,7 +48,7 @@ ES5 中的 `hasOwnProperty` 需要访问一个内部方法：`GetOwnProperty`，
 
 但对于值为 `undefined` 的成员无效，这时就需要使用 `in` 操作符：
 ​  
- var Class = function(){this.P = undefined;};
+var Class = function(){this.P = undefined;};
 Class.prototype = {Q:undefined;};
 var O = new Class();
 

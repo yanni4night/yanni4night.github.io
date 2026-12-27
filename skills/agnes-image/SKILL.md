@@ -1,7 +1,6 @@
 ---
 name: agnes-image
 description: Generate images with the agnes-image-2.5-flash model and save them into the blog's images directory
-trigger: When the user wants to generate an image with Agnes (text-to-image or image-to-image), create a cover image for a post, or call the agnes-image-2.5-flash model
 ---
 
 # Agnes Image Skill
@@ -21,7 +20,7 @@ Check it up front:
 [ -n "$AGNES_API_KEY" ] || echo "AGNES_API_KEY is not set"
 ```
 
-If unset, ask the user to `export AGNES_API_KEY=...` in their shell (or persist it via Claude Code's settings `env` block). **Never** echo the key, log it, or write it to disk.
+If unset, ask the user to `export AGNES_API_KEY=...` in their shell (or persist it in your agent's environment configuration (e.g. OpenCode settings.json "env" or your shell profile)). **Never** echo the key, log it, or write it to disk.
 
 ## Workflow
 
@@ -87,7 +86,7 @@ Accept any `WxH` the user types.
 
 The skill saves the image under `source/images/<slug>/<filename>`. Infer `<slug>` in this order — **stop at first hit**:
 
-1. **IDE active selection / open file** — if the conversation context (e.g. `ide_selection`) points at `source/_posts/YYYY-MM-DD-<slug>.md`, extract `<slug>` from the filename (strip date prefix and `.md`).
+1. **Active selection / open file (where supported)** — if the conversation context points at `source/_posts/YYYY-MM-DD-<slug>.md`, extract `<slug>` from the filename (strip date prefix and `.md`).
 2. **Recently-touched post in this turn** — if a `source/_posts/...md` file was Read/Edited/Written earlier in this conversation, use its slug.
 3. **Most recently modified post on disk** — fallback:
 
@@ -135,7 +134,7 @@ jq -n \
       { response_format: "b64_json" }
       + (if $images == null then {} else { image: $images } end)
     )
-  }' > /tmp/agnes-payload.json
+  }' > ${TMPDIR:-/tmp}/agnes-payload.json
 ```
 
 Send it:
@@ -145,8 +144,8 @@ curl --max-time 360 -sS \
   -X POST https://api.agnes-ai.cn/v1/images/generations \
   -H "Authorization: Bearer $AGNES_API_KEY" \
   -H "Content-Type: application/json" \
-  -d @/tmp/agnes-payload.json \
-  > /tmp/agnes-response.json
+  -d @${TMPDIR:-/tmp}/agnes-payload.json \
+  > ${TMPDIR:-/tmp}/agnes-response.json
 ```
 
 Decode and write the raw PNG. **Path conventions used by the rest of the workflow:**
@@ -157,14 +156,14 @@ Decode and write the raw PNG. **Path conventions used by the rest of the workflo
 ```bash
 RAW_PATH="${OUT_PATH%.*}.png"
 
-err=$(jq -r '.error // empty' /tmp/agnes-response.json)
+err=$(jq -r '.error // empty' ${TMPDIR:-/tmp}/agnes-response.json)
 if [ -n "$err" ]; then
   echo "Agnes API error: $err"
-  jq . /tmp/agnes-response.json
+  jq . ${TMPDIR:-/tmp}/agnes-response.json
   exit 1
 fi
 
-jq -r '.data[0].b64_json' /tmp/agnes-response.json | base64 -d > "$RAW_PATH"
+jq -r '.data[0].b64_json' ${TMPDIR:-/tmp}/agnes-response.json | base64 -d > "$RAW_PATH"
 ```
 
 The model returns a PNG, typically 1–2 MB and oversized (e.g. 1152×864 even when `size` was `800x600` — `agnes-image-2.5-flash` treats `size` as an aspect-ratio hint, not a hard constraint). Write it to a temporary `<name>.png` first, then compress it in Step 6.
@@ -249,7 +248,7 @@ If the user has a strong preference, ask before applying — but ship a width by
    - "After line N" — they type a line number.
    - "At the end of the post" — appended before any trailing blank lines.
 
-Use the `Edit` tool to make the change. The exact string to match comes from reading the file first; the new string adds the blank-line-padded `<img>` tag. Example for inserting after a paragraph:
+Use your editing tool (Edit/patch or equivalent) to make the change. The exact string to match comes from reading the file first; the new string adds the blank-line-padded `<img>` tag. Example for inserting after a paragraph:
 
 ```text
 old: <paragraph text>\n\n<next paragraph>

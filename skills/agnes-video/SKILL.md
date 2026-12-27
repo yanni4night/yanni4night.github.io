@@ -1,7 +1,6 @@
 ---
 name: agnes-video
 description: Generate videos with the agnes-video-2.5-flash model and embed them into blog posts
-trigger: When the user wants to generate a video with Agnes (text-to-video, image-to-video, multi-image video, or keyframe animation)
 ---
 
 # Agnes Video Skill
@@ -137,7 +136,7 @@ Optional parameters to offer:
 
 The skill saves the video under `source/images/<slug>/<filename>.mp4`. Infer `<slug>` in this order — **stop at first hit**:
 
-1. **IDE active selection / open file** — if the conversation context points at `source/_posts/YYYY-MM-DD-<slug>.md`, extract `<slug>`.
+1. **Active selection / open file (where supported)** — if the conversation context points at `source/_posts/YYYY-MM-DD-<slug>.md`, extract `<slug>`.
 2. **Recently-touched post in this turn** — if a `source/_posts/...md` file was Read/Edited/Written earlier.
 3. **Most recently modified post on disk** — fallback:
    ```bash
@@ -181,7 +180,7 @@ jq -n \
     height: $height,
     num_frames: $num_frames,
     frame_rate: $frame_rate
-  }' > /tmp/agnes-video-payload.json
+  }' > ${TMPDIR:-/tmp}/agnes-video-payload.json
 
 # For Image-to-Video (add image field — raw base64, NOT data URI)
 # $IMAGE_B64 should be the raw base64 string from: base64 -i "$LOCAL_FILE" | tr -d '\n'
@@ -201,7 +200,7 @@ jq -n \
     height: $height,
     num_frames: $num_frames,
     frame_rate: $frame_rate
-  }' > /tmp/agnes-video-payload.json
+  }' > ${TMPDIR:-/tmp}/agnes-video-payload.json
 
 # For Multi-Image Video or Keyframe Animation (use extra_body)
 # $IMAGES_JSON should be a JSON array of raw base64 strings (NOT data URIs)
@@ -226,7 +225,7 @@ jq -n \
       image: $images,
       mode: $mode
     }
-  }' > /tmp/agnes-video-payload.json
+  }' > ${TMPDIR:-/tmp}/agnes-video-payload.json
 
 # Optional fields (add if user specified):
 #   --argjson seed "$SEED" + ."seed" = $seed
@@ -241,19 +240,19 @@ curl --max-time 120 -sS \
   -X POST https://api.agnes-ai.cn/v1/videos \
   -H "Authorization: Bearer $AGNES_API_KEY" \
   -H "Content-Type: application/json" \
-  -d @/tmp/agnes-video-payload.json \
-  > /tmp/agnes-video-response.json
+  -d @${TMPDIR:-/tmp}/agnes-video-payload.json \
+  > ${TMPDIR:-/tmp}/agnes-video-response.json
 ```
 
 Parse the response:
 
 ```bash
-TASK_ID=$(jq -r '.task_id // .id // empty' /tmp/agnes-video-response.json)
-VIDEO_ID=$(jq -r '.video_id // empty' /tmp/agnes-video-response.json)
+TASK_ID=$(jq -r '.task_id // .id // empty' ${TMPDIR:-/tmp}/agnes-video-response.json)
+VIDEO_ID=$(jq -r '.video_id // empty' ${TMPDIR:-/tmp}/agnes-video-response.json)
 
 if [ -z "$TASK_ID" ] || [ -z "$VIDEO_ID" ]; then
   echo "Failed to create video task:"
-  jq . /tmp/agnes-video-response.json
+  jq . ${TMPDIR:-/tmp}/agnes-video-response.json
   exit 1
 fi
 ```
@@ -343,7 +342,7 @@ fi
 Clean up temp files:
 
 ```bash
-rm -f /tmp/agnes-video-payload.json /tmp/agnes-video-response.json
+rm -f ${TMPDIR:-/tmp}/agnes-video-payload.json ${TMPDIR:-/tmp}/agnes-video-response.json
 ```
 
 Print a one-line summary: file size and duration.
@@ -374,10 +373,10 @@ The NexT content column is roughly 700 px wide on desktop. Videos wider than 640
 
 **Insertion point:** same logic as the image skill:
 
-1. **If IDE active selection** exists, insert immediately after line L_end.
+1. **If an active selection** exists (where supported), insert immediately after its last line.
 2. **Otherwise**, ask the user: "After line N" or "At the end of the post".
 
-Use the `Edit` tool to make the change. Wrap the `<video>` tag in blank lines above and below.
+Use your editing tool (Edit/patch or equivalent) to make the change. Wrap the `<video>` tag in blank lines above and below.
 
 If a markdown linter flags `MD033/no-inline-html`, **ignore it** — the project consistently uses inline HTML for media.
 

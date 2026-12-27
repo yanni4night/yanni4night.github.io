@@ -48,7 +48,7 @@ tags:
 
 分别观察一下 [Gecko](https://developer.mozilla.org/en-US/docs/Mozilla/Gecko) 和 [Webkit](http://www.webkit.org) 关于 `(HTML)Document` 部分的 IDL ：
 ​  
- //Gecko 中 HTMLDocument.webidl 文件
+//Gecko 中 HTMLDocument.webidl 文件
 interface HTMLDocument : Document {
 NodeList getElementsByName(DOMString elementName);
 };
