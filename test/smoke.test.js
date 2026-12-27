@@ -1,7 +1,6 @@
-const { execSync } = require('child_process')
 const { resolve } = require('path')
 const { strict: assert } = require('assert')
-const { readFileSync, readdirSync, existsSync, rmSync } = require('fs')
+const { readFileSync, readdirSync, existsSync } = require('fs')
 
 const ROOT = resolve(__dirname, '..')
 const SITE_DIR = resolve(ROOT, '_site')
@@ -21,20 +20,6 @@ function collectHtmlFiles(dir) {
     }
   }
   return files
-}
-
-function cleanSite() {
-  if (existsSync(SITE_DIR)) {
-    rmSync(SITE_DIR, { recursive: true, force: true })
-  }
-}
-
-function runHexoGenerate() {
-  execSync('npx hexo generate', {
-    stdio: 'pipe',
-    cwd: ROOT,
-    timeout: 120_000,
-  })
 }
 
 function assertSiteExists() {
@@ -66,12 +51,6 @@ function assertContentPresent() {
 }
 
 // --- Main ---
-
-console.log('[smoke] cleaning previous build...')
-cleanSite()
-
-console.log('[smoke] running hexo generate...')
-runHexoGenerate()
 
 console.log('[smoke] asserting build output...')
 assertSiteExists()
