@@ -1,3 +1,5 @@
+# Paths skipped by Prettier formatting. Overlaps .gitignore / eslint ignores by
+# coincidence: formatting has its own scope (source/images is data, not prose).
 node_modules/
 _site/
 public/

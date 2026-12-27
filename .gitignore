@@ -1,3 +1,6 @@
+# Excluded from version control. Some entries overlap .prettierignore / eslint
+# ignores by coincidence — each tool has its own scope.
+
 # OS
 .DS_Store
 Thumbs.db
