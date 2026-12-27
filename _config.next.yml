@@ -57,11 +57,12 @@ sidebar:
   display: always
   padding: 18
   offset: 12
+  width_expanded: 280
 
 avatar:
   url: /images/avatar.png
   rounded: true
-  rotated: true
+  rotated: false
 
 site_state: true
 
@@ -162,14 +163,14 @@ calendar:
 preconnect: false
 
 text_align:
-  desktop: justify
-  mobile: justify
+  desktop: left
+  mobile: left
 
 mobile_layout_economy: false
 
 theme_color:
-  light: '#222'
-  dark: '#222'
+  light: '#F5F3EE'
+  dark: '#F5F3EE'
 
 body_scrollbar:
   overlay: false
@@ -198,42 +199,42 @@ reading_progress:
   start_at: left
   position: top
   reversed: false
-  color: '#85DB9E'
+  color: '#9C2F26'
   height: 3px
 
 bookmark:
-  enable: true
+  enable: false
   color: '#222'
   save: auto
 
 github_banner:
-  enable: true
+  enable: false
   permalink: https://github.com/yanni4night
 
 # ---------------------------------------------------------------
 # Font
 # ---------------------------------------------------------------
 font:
-  enable: false
+  enable: true
   host:
   global:
-    external: true
-    family: Lato
+    external: false
+    family: "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif"
     size:
   title:
-    external: true
-    family:
+    external: false
+    family: "'Noto Serif SC', 'Songti SC', 'SimSun', serif"
     size:
   headings:
-    external: true
-    family:
+    external: false
+    family: "'Noto Serif SC', 'Songti SC', 'SimSun', serif"
     size:
   posts:
-    external: true
-    family:
+    external: false
+    family: "-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif"
   codes:
-    external: true
-    family:
+    external: false
+    family: 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace'
 
 # ---------------------------------------------------------------
 # SEO
@@ -305,7 +306,7 @@ quicklink:
 # Animation
 # ---------------------------------------------------------------
 motion:
-  enable: true
+  enable: false
   async: false
   transition:
     menu_item: fadeInDown
