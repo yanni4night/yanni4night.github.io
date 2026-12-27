@@ -281,3 +281,22 @@ body {
 .bookmark i {
   color: var(--ink-soft);
 }
+
+/* 响应式与动效兜底 */
+@media (max-width: 768px) {
+  .main-inner {
+    max-width: 100%;
+  }
+  .post-body {
+    font-size: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
