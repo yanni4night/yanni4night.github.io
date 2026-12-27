@@ -258,3 +258,26 @@ body {
 .links-of-author a:hover i {
   color: var(--cinnabar);
 }
+
+/* 页脚与悬浮控件 */
+.footer {
+  background: var(--paper);
+  color: var(--ink-soft);
+  border-top: 1px solid var(--line);
+}
+.footer .fa-heart {
+  color: var(--ink-soft);
+}
+.back-to-top {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+.back-to-top:hover {
+  color: var(--cinnabar);
+  border-color: var(--cinnabar);
+}
+.bookmark,
+.bookmark i {
+  color: var(--ink-soft);
+}
