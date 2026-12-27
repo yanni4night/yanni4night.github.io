@@ -52,3 +52,43 @@ body {
 .site-meta {
   text-align: left;
 }
+
+/* 文章排版 */
+.main-inner {
+  max-width: 720px;
+}
+.post-title {
+  text-align: left;
+  color: var(--ink);
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+}
+.post-meta {
+  color: var(--ink-soft);
+}
+.post-meta-item + .post-meta-item::before {
+  content: '';
+  margin: 0 0.5em;
+}
+.post-body {
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+@media (min-width: 1200px) {
+  .post-body {
+    font-size: 1rem;
+  }
+}
+.post-body a {
+  color: var(--ink);
+}
+.post-body a:hover {
+  color: var(--cinnabar);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.post-body blockquote {
+  border-left: 2px solid var(--cinnabar);
+  background: transparent;
+  color: var(--ink);
+}
