@@ -14,3 +14,41 @@ body {
   color: var(--ink);
   line-height: 1.8;
 }
+
+/* 页头与导航 */
+.brand {
+  background: transparent;
+}
+.site-title {
+  color: var(--ink);
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', serif;
+  letter-spacing: 0.04em;
+}
+.site-subtitle {
+  color: var(--ink-soft);
+}
+.menu {
+  color: var(--ink);
+}
+.menu a:hover {
+  color: var(--cinnabar);
+}
+.menu-item-badge {
+  background: var(--paper-2);
+  color: var(--ink-soft);
+}
+.headband {
+  background: var(--cinnabar);
+}
+
+/* 站名左对齐（东方书卷） */
+.site-brand-container {
+  text-align: left;
+}
+
+.site-brand-container {
+  justify-content: flex-start;
+}
+.site-meta {
+  text-align: left;
+}
