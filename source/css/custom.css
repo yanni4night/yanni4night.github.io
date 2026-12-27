@@ -198,3 +198,63 @@ body {
 .tag-cloud a:hover {
   color: var(--cinnabar);
 }
+
+/* 侧栏：宣纸底 + 墨色 */
+.sidebar,
+.sidebar-inner {
+  background: var(--paper);
+  color: var(--ink);
+}
+.sidebar .site-title,
+.sidebar .author-info,
+.sidebar .author-info .site-name {
+  color: var(--ink);
+}
+.sidebar .site-description,
+.sidebar .author-info-detail,
+.sidebar .sidebar-nav .nav-item a {
+  color: var(--ink-soft);
+}
+.sidebar .sidebar-nav,
+.sidebar .nav-item,
+.sidebar .links-of-author {
+  border-color: var(--line);
+}
+.sidebar .links-of-author a::before {
+  color: var(--ink-soft);
+}
+.sidebar .sidebar-toggle {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+.sidebar .sidebar-toggle .toggle-line {
+  background: var(--ink);
+}
+
+/* 侧栏开关（不在 .sidebar 内，单独修正） */
+.sidebar-toggle {
+  background: transparent;
+  border: 1px solid var(--line);
+}
+.sidebar-toggle .toggle-line {
+  background: var(--ink);
+}
+
+/* 侧栏作者名与社交图标对比度 */
+.sidebar .site-author-name {
+  color: var(--ink);
+}
+.sidebar .author-info-detail,
+.sidebar .site-description {
+  color: var(--ink-soft);
+}
+.links-of-author a,
+.links-of-author a::before,
+.links-of-author i {
+  color: var(--ink-soft);
+}
+.links-of-author a:hover,
+.links-of-author a:hover i {
+  color: var(--cinnabar);
+}
