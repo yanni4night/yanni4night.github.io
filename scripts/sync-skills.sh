@@ -3,29 +3,29 @@
 # Single source of truth: skills/<name>/SKILL.md
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SRC="$ROOT/skills"
+source "$(dirname "${BASH_SOURCE[0]}")/lib/skills.sh"
 
-AGENTS=(claude agents)
-
-for agent in "${AGENTS[@]}"; do
-  dir="$ROOT/.$agent/skills"
-  mkdir -p "$dir"
-  for skill in "$SRC"/*/; do
-    name="$(basename "$skill")"
-    link="$dir/$name"
-    target="../../skills/$name"
-    if [ -L "$link" ]; then
-      if [ "$(readlink "$link")" != "$target" ]; then
-        rm "$link"
-        ln -s "$target" "$link"
-      fi
-    elif [ -e "$link" ]; then
-      echo "warning: $link exists and is not a symlink; leaving it" >&2
-    else
+link_skill() {
+  local skill="$1" agent="$2"
+  local name target link
+  name="$(basename "$skill")"
+  target="../../skills/$name"
+  link="$PROJECT_ROOT/.$agent/skills/$name"
+  if [ -L "$link" ]; then
+    if [ "$(readlink "$link")" != "$target" ]; then
+      rm "$link"
       ln -s "$target" "$link"
     fi
-  done
+  elif [ -e "$link" ]; then
+    echo "warning: $link exists and is not a symlink; leaving it" >&2
+  else
+    ln -s "$target" "$link"
+  fi
+}
+
+for agent in "${AGENTS[@]}"; do
+  mkdir -p "$PROJECT_ROOT/.$agent/skills"
+  for_each_skill link_skill "$agent"
 done
 
 echo "Skills synced to: ${AGENTS[*]}"

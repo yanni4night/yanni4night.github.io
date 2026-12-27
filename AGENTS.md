@@ -46,7 +46,7 @@ Skills are authored once in `skills/<name>/SKILL.md` and exposed to every agent 
 | Claude Code                         | `.claude/skills/`   |
 | OpenCode（原生，可选）              | `.opencode/skills/` |
 
-默认只铺开 `.agents/skills` 与 `.claude/skills`：前者是跨 agent 的 Agent Skills 开放标准，后者兼容 Claude Code；OpenCode 两者都读（并原生支持 `.opencode/skills`）。若你的 agent 需要别的目录，把它加进 `scripts/sync-skills.sh` 的 `AGENTS` 再跑一次即可。
+默认只铺开 `.agents/skills` 与 `.claude/skills`：前者是跨 agent 的 Agent Skills 开放标准，后者兼容 Claude Code；OpenCode 两者都读（并原生支持 `.opencode/skills`）。若你的 agent 需要别的目录，把它加进 `scripts/lib/skills.sh` 的 `AGENTS` 再跑一次即可。
 
 Available skills:
 
