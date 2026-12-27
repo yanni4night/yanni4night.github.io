@@ -92,3 +92,47 @@ body {
   background: transparent;
   color: var(--ink);
 }
+
+/* 代码块与内容组件 */
+.post-body pre,
+.post-body .highlight,
+.post-body .codeblock {
+  background: var(--code-bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink);
+}
+.post-body pre code,
+.post-body .hljs {
+  background: transparent;
+  color: var(--ink);
+}
+.post-body .hljs-keyword,
+.post-body .hljs-string,
+.post-body .hljs-comment,
+.post-body .hljs-number,
+.post-body .hljs-title,
+.post-body .hljs-built_in {
+  color: var(--ink-soft);
+}
+.post-body .gutter,
+.post-body .lineno {
+  color: var(--line);
+}
+.post-body table th,
+.post-body table td {
+  border: 1px solid var(--line);
+}
+.post-body table th {
+  background: var(--paper-2);
+}
+.post-body .note {
+  background: var(--paper-2);
+  border-left: 2px solid var(--line);
+}
+.post-body .tabs .tab {
+  border: 1px solid var(--line);
+}
+.post-body .tabs .tab:hover {
+  color: var(--cinnabar);
+}
