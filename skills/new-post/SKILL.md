@@ -90,25 +90,13 @@ Then, modify the frontmatter to add `layout: post` and `categories:` (the scaffo
 
 Read the generated file, then use the Edit tool to transform the frontmatter:
 
-**Target frontmatter format:**
-
-```yaml
----
-layout: post
-title: "{title}"
-date: {today} {HH}:{mm}:{ss} +0800
-categories: {category}
-tags:
----
-```
+**Frontmatter source of truth:** `scaffolds/post.md`. Hexo generates the file from this template, so `layout`, `title`, `date`, `categories`, and `tags` already follow the project contract. After renaming, only fill `categories:` and add any `tags:`.
 
 Key rules:
 
-- `layout: post` goes first (before title)
-- `title:` uses double quotes around the title value
-- `date:` uses format `YYYY-MM-DD HH:mm:ss +0800` — use current time or `00:00:00` as default
-- `categories:` is a single value (no YAML array brackets)
-- `tags:` stays empty if none provided
+- Do not redefine the field set here — edit `scaffolds/post.md` if the contract changes.
+- `categories:` is a single value (no YAML array brackets).
+- `tags:` stays empty if none provided.
 - Prettier rules: no semicolons, 100-char width, 2-space indentation
 
 ### Step 6: Create Image Directory
