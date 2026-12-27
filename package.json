@@ -13,7 +13,7 @@
     "lint:fix": "eslint . --fix && prettier --write .",
     "test": "node test/smoke.test.js",
     "pretest": "npm run build",
-    "prepare": "husky"
+    "prepare": "husky && bash scripts/sync-skills.sh"
   },
   "hexo": {
     "version": "8.1.2"

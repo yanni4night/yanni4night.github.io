@@ -1,7 +1,6 @@
 ---
 name: new-post
 description: Create a new blog post for the Hexo static site blog with interactive wizard
-trigger: When the user wants to create a new blog post, write a new article, or start drafting content for the blog
 ---
 
 # New Post Skill
@@ -138,7 +137,7 @@ For book review posts that include the WeChat QR code, suggest adding:
 
 ### Step 8: Open File for Editing
 
-Open the created post file in the workspace editor so the user can start writing immediately.
+Open the created post file in the user's editor/workspace if the environment supports it, so they can start writing immediately.
 
 ### Step 9: Build Verification (Optional)
 
