@@ -8,7 +8,7 @@
   <link rel="shortcut icon" href="/images/favicon/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon-180.png">
   <title>{% block title %}{{ config.title }}{% endblock %}</title>
-  {{ css('css/main.css') }}
+  <link rel="stylesheet" href="/css/main.css?v={{ asset_hash }}">
   <link rel="preload" as="image" href="/images/hero-home.webp">
 </head>
 <body>
