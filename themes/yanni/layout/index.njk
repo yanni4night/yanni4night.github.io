@@ -1,0 +1,26 @@
+{% extends '_layout.njk' %}
+{% block content %}
+<section class="hero hero-wide" data-parallax>
+  <img class="hero-img" src="/images/hero-home-wide.webp" alt="" width="1536" height="658" loading="eager" fetchpriority="high">
+  <div class="hero-overlay">
+    <h1 class="hero-title">{{ config.title }}</h1>
+    <p class="hero-sub">{{ config.subtitle }}</p>
+  </div>
+</section>
+<div class="post-list">
+{% for post in page.posts | default([]) | toarray %}
+  <article class="post-item reveal">
+    <h2 class="post-item-title"><a href="{{ url_for(post.path) }}">{{ post.title }}</a></h2>
+    {% set pcats = post.categories | default([]) | toarray %}
+    <div class="post-item-meta">
+      <time>{{ date(post.date, 'YYYY-MM-DD') }}</time>
+      {% if pcats.length %} · {{ pcats[0].name }}{% endif %}
+    </div>
+    {% if post.excerpt %}
+    <p class="post-item-excerpt">{{ truncate(strip_html(post.excerpt), 160) }}</p>
+    {% endif %}
+  </article>
+{% endfor %}
+</div>
+{{ paginator({ prev_text: '上一页', next_text: '下一页' }) }}
+{% endblock %}

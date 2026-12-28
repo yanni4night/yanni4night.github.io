@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{ config.language | default('zh-CN') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon/favicon-16.png">
+  <link rel="shortcut icon" href="/images/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon-180.png">
+  <title>{% block title %}{{ config.title }}{% endblock %}</title>
+  {{ css('css/main.css') }}
+  <link rel="preload" as="image" href="/images/hero-home.webp">
+</head>
+<body>
+<div class="progress-bar" aria-hidden="true"></div>
+{% include 'partials/header.njk' %}
+<main class="main wrap">
+{% block content %}{% endblock %}
+</main>
+{% include 'partials/footer.njk' %}
+{% include 'partials/search.njk' %}
+{{ js('js/motion.js') }}
+{{ js('js/pjax.js') }}
+{{ js('js/search.js') }}
+{% include 'partials/analytics.njk' %}
+</body>
+</html>

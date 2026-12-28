@@ -1,0 +1,18 @@
+{% extends '_layout.njk' %}
+{% block title %}分类 · {{ config.title }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1 class="hero-title">分类</h1>
+  <p class="hero-sub">共 {{ site.categories.data.length }} 个分类</p>
+</section>
+<div class="category-tree">
+{% for c in site.categories.data %}{% if not c.parent %}
+  <div class="cat-node">
+    <a class="cat-link" href="{{ url_for(c.path) }}">{{ c.name }}<span class="cat-count">{{ c.posts.data.length }}</span></a>
+    {% for s in site.categories.data %}{% if s.parent === c._id %}
+      <a class="cat-link sub" href="{{ url_for(s.path) }}">{{ s.name }}<span class="cat-count">{{ s.posts.data.length }}</span></a>
+    {% endif %}{% endfor %}
+  </div>
+{% endif %}{% endfor %}
+</div>
+{% endblock %}

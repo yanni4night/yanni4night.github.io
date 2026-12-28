@@ -1,0 +1,35 @@
+{% extends '_layout.njk' %}
+{% block title %}{{ page.title }} · {{ config.title }}{% endblock %}
+{% block content %}
+{%- set srcs = [] -%}
+{%- for chunk in (page.content or '').split('src="') -%}
+  {%- set url = chunk.split('"')[0] -%}
+  {%- set low = url | lower -%}
+  {%- if low.indexOf('.png') !== -1 or low.indexOf('.jpg') !== -1 or low.indexOf('.jpeg') !== -1 or low.indexOf('.webp') !== -1 or low.indexOf('.gif') !== -1 -%}
+    {%- if srcs.length < 6 -%}{%- set srcs = srcs.concat([url]) -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+<article class="post">
+  <h1 class="post-title"{% if srcs.length %} data-has-img{% endif %}>
+    {% if srcs.length %}<span class="post-title-bg" aria-hidden="true">{% for u in srcs %}<img src="{{ u }}" alt="" loading="lazy">{% endfor %}</span>{% endif %}
+    <span class="post-title-text">{{ page.title }}</span>
+  </h1>
+  {% set cats = page.categories | default([]) | toarray %}
+  <div class="post-meta">
+    <time>{{ date(page.date, 'YYYY-MM-DD') }}</time>
+    {% for c in cats %} · <a href="{{ url_for(c.path) }}">{{ c.name }}</a>{% endfor %}
+  </div>
+  <div class="post-body">{{ page.content }}</div>
+  {%- set tags = page.tags | default([]) | toarray %}
+  {% if tags.length %}
+  <div class="post-tags">
+    {% for t in tags %}<a class="tag-chip" href="{{ url_for(t.path) }}">{{ t.name }}</a>{% endfor %}
+  </div>
+  {% endif %}
+  <nav class="post-nav">
+    {% if page.prev %}<a class="prev" href="{{ url_for(page.prev.path) }}">← {{ page.prev.title }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ url_for(page.next.path) }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+</article>
+{% include 'partials/comments.njk' %}
+{% endblock %}

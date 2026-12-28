@@ -1,0 +1,14 @@
+{% extends '_layout.njk' %}
+{% block title %}标签 · {{ config.title }}{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1 class="hero-title">标签</h1>
+  <p class="hero-sub">共 {{ site.tags.data.length }} 个标签</p>
+</section>
+<div class="tag-cloud">
+{% for tag in site.tags.data %}
+  {% set count = tag.posts.data.length %}
+  <a class="tag-cloud-link" href="{{ url_for(tag.path) }}" style="font-size: {{ 12 + count * 0.5 }}px">{{ tag.name }}<span class="tag-count">{{ count }}</span></a>
+{% endfor %}
+</div>
+{% endblock %}

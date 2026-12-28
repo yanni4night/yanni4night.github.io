@@ -1,0 +1,22 @@
+{% extends '_layout.njk' %}
+{% block title %}归档 · {{ config.title }}{% endblock %}
+{% block content %}
+<section class="hero hero-wide" data-parallax>
+  <img class="hero-img" src="/images/hero-archive.webp" alt="" width="1280" height="853" loading="lazy" fetchpriority="low">
+  <div class="hero-overlay">
+    <h1 class="hero-title">归档</h1>
+    <p class="hero-sub">共 {{ page.posts | default([]) | toarray | length }} 篇</p>
+  </div>
+</section>
+<div class="archive">
+{% set lastYear = '' %}
+{% for post in page.posts | default([]) | toarray %}
+  {% set y = date(post.date, 'YYYY') %}
+  {% if y != lastYear %}{% set lastYear = y %}<h2 class="archive-year">{{ y }}</h2>{% endif %}
+  <div class="archive-item reveal">
+    <time>{{ date(post.date, 'MM-DD') }}</time>
+    <a href="{{ url_for(post.path) }}">{{ post.title }}</a>
+  </div>
+{% endfor %}
+</div>
+{% endblock %}
