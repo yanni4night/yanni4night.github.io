@@ -21,6 +21,7 @@ This is a Hexo static blog site for Yanni4night, deployed to GitHub Pages.
 - **Config split:** `_config.yml` (Hexo site config) and `_config.next.yml` (theme config). The theme config is large and auto-generated — avoid modifying it unless you understand NexT theme internals.
 - **Content:** All posts live in `source/_posts/`, named `YYYY-MM-DD-slug.md`. Images go in `source/images/`.
 - **Scaffolds:** `scaffolds/post.md` is the template for new posts (`hexo new post "title"`).
+- **Theme:** self-built `themes/yanni` (Nunjucks + native CSS/JS, 晨雾光园风格). NexT is retired but `_config.next.yml` is kept for rollback (`theme: next`).
 - **Build output:** `_site/` — never edit this directory directly.
 - **Language:** zh-CN (Chinese), timezone Asia/Shanghai.
 
