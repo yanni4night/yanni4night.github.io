@@ -716,7 +716,8 @@ a {
 }
 
 /* 正文图片居中 */
-.post-body img {
+.post-body img,
+.post-body video {
   display: block;
   margin: 1.2em auto;
   max-width: 100%;
