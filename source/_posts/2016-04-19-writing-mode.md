@@ -27,7 +27,7 @@ tags:
 
 古代汉语文字有着垂直从右到左书写的习惯，比如千家万户门前的对联，比如书法：
 
-![书法](/images/writing-mode/calligraphy.jpg)
+![书法](/images/writing-mode/calligraphy.webp)
 
 为了实现这种排版，我们通过设置 _writing-mode_ 和 _direction_ 实现：
 

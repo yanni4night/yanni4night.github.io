@@ -314,7 +314,7 @@ console.log(new B(18).age) // => 18
 
 下图很好地反应了诸多对象的关系。值得一提的是， _b_ 也可能成为下一级类的 prototype，你可以清晰地看到通过 \_\_proto\_\_ 搜索原型链的轨迹。
 
-![js-inherit](/images/inherits/inherit.jpg)
+![js-inherit](/images/inherits/inherit.webp)
 
 ---
 

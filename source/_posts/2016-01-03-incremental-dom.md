@@ -214,14 +214,14 @@ patch(document.querySelector('#content'), function () {
 
 由于直接在原始 DOM 上做脏检查，`Incremental DOM` 在性能上有所下降。
 
-![](/images/incremental/LayoutAndPaint.png)
+![](/images/incremental/LayoutAndPaint.webp)
 
 上图是各个框架在布局和绘画上的性能比较，可见 `Incremental DOM` 是垫底的。
 
 `Incremental DOM` 用性能来换取内存优化：
 
-![](/images/incremental/MajorGC.png)
-![](/images/incremental/MinorGC.png)
+![](/images/incremental/MajorGC.webp)
+![](/images/incremental/MinorGC.webp)
 
 上图是各个框架在 GC 上的性能，`Incremental DOM` 表现十分优越。
 

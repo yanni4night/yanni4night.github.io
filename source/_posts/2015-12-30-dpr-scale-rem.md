@@ -130,7 +130,7 @@ foo*rem = 2.5 * (75 / 69) \_ (414 / 375) = 3rem = 3 \* 69px = 414px / 2
 
 `CSS3` 中新增了 `vw` 和 `vh` 两个单位，分别代表可见区域宽高的百分之一，目前浏览器支持程度还不好：
 
-![caniuse](/images/scale/caniuse.png)
+![caniuse](/images/scale/caniuse.webp)
 
 为了向后兼容，我们取 `foo_w` 的十分之一（百分之一会出小数）作为 `foo_fs`：
 

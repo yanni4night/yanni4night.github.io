@@ -7,7 +7,7 @@ tags:
   - 红楼梦
 ---
 
-> <font size=1>本文整理自"莺见"微信公众号：<img src="/images/wx/wx.png" width="300" /></font>
+> <font size=1>本文整理自"莺见"微信公众号：<img src="/images/wx/wx.webp" width="300" /></font>
 
 <br/>
 

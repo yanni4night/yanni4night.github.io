@@ -12,13 +12,13 @@ tags:
   - 江户川乱步
 ---
 
-> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.png" width="300" /></font>
+> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.webp" width="300" /></font>
 
 <br />
 
 这本书中的第二部分是《湖畔亭事件》。
 
-<img src="/images/incident-at-the-lakeside-inn/book.jpg" />
+<img src="/images/incident-at-the-lakeside-inn/book.webp" />
 
 这是一部典型的乱步对自身影射的作品，因为它是关于透镜的，我们在《幻影城主》中读过乱步的自述，他特别对透镜痴迷，由此可以联想到另一部作品《镜地狱》。透镜装置带来的另一种元素就是偷窥，在很多作品中也有涉及。
 
@@ -38,7 +38,7 @@ tags:
 
 于是在一天夜里，我爬上了窗外的大树，布置好了这套装置。从我床头的暗箱里，能直接看到楼下更衣室内的场景。
 
-<img src="/images/incident-at-the-lakeside-inn/1.jpg" />
+<img src="/images/incident-at-the-lakeside-inn/1.webp" />
 
 能看到什么在这里就不必多说了。当然，最让我感兴趣的是这些人在人前人后表现出来的差异。
 
@@ -64,7 +64,7 @@ tags:
 
 河野对这件事情非常感兴趣，不仅看了我的设备，还带我下到更衣室重新勘验现场。
 
-<img src="/images/incident-at-the-lakeside-inn/2.jpg" />
+<img src="/images/incident-at-the-lakeside-inn/2.webp" />
 
 这次有了新的发现，河野揭开了地上的一个似乎放错位置的地垫，下面有一道疑似血迹的地方。往周边一看，似乎也有多处类似的痕迹。
 
@@ -96,7 +96,7 @@ tags:
 
 黑影闻声后立马跑掉了，河野立即跳下屋顶，追了上去。我为了避免刚才的骚动引来的旅馆工作人员发现我正在做的奇怪事情，赶紧收好了东西，爬进了被窝。
 
-<img src="/images/incident-at-the-lakeside-inn/3.jpg" />
+<img src="/images/incident-at-the-lakeside-inn/3.webp" />
 
 不多时，河野失落地回来了，说他跟丢了，不过也有意外收获。他捡到了一个东西，是一只皮夹。皮夹里面装满了崭新的纸钞，二人猜测可能就是行李箱绅士的，也就是 11 号客房那个男人。决定第二天早上去打听到底是谁的。
 
@@ -130,7 +130,7 @@ tags:
 
 接下来就是河野独自的调查，他并没有带上我。有一日遇到他的房间里来了一名派出所的巡查，提到了一个新的线索：附近村子的村民提到案发当晚，很多人都闻到了一股类似火葬场的味道。
 
-<img src="/images/incident-at-the-lakeside-inn/4.jpg" />
+<img src="/images/incident-at-the-lakeside-inn/4.webp" />
 
 于是出现了另一种可能，就是长吉的尸体被浴场的炉灶烧掉了。接着，河野拿出了另一个证据，就是我在偷窥镜中看到的那把短刀。
 
@@ -152,7 +152,7 @@ tags:
 
 在火车上，出现了一个意外，让故事的走向发生了根本的改变。由于火车的晃动，河野的手提包从货架上掉落，里面的东西露了出来，让我大吃一惊，竟然是一卷卷的钞票和一个医生用的玻璃针筒。河野慌张地收了起来，让我的疑心更重了。
 
-<img src="/images/incident-at-the-lakeside-inn/5.jpg" />
+<img src="/images/incident-at-the-lakeside-inn/5.webp" />
 
 他似乎也心事重重，本来应该下车的站点也错过了，不过似乎是故意的。
 
@@ -174,7 +174,7 @@ tags:
 
 所谓凶案发生后，三造担心行李箱会给他带来麻烦，因此把箱子扔进了炉灶中焚烧。箱子是皮革制作的，因此才会有附近的村民闻到焚尸的味道。
 
-<img src="/images/incident-at-the-lakeside-inn/6.jpg" />
+<img src="/images/incident-at-the-lakeside-inn/6.webp" />
 
 河野担心三造露出马脚，影响他的秘密，因此怂恿三造带上钱赶紧跑入深山。同时他也跟上了，不料三造却在一处栈道处失足跌落山崖。河野试图去救三造，但是已没有希望，因此带上他的钞票回来了。
 

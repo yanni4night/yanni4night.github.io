@@ -11,7 +11,7 @@ tags:
 
 观察[这个](/example/miss-right-margin.html)页面，在可滚动区域内部，为 _.content_ 元素定义的右边距消失了。
 
-![Missing Right Margin](/images/missing-right-margin/missing.jpg)
+![Missing Right Margin](/images/missing-right-margin/missing.webp)
 
 StackOverflow 上有关于这个现象的详细[解释](http://stackoverflow.com/questions/11695354/css-right-margin-does-not-work-inside-a-div-with-overflow-scroll)，简单来讲这就是 CSS 这么[要求](https://www.w3.org/TR/CSS21/visudet.html#blockwidth)的。
 

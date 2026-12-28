@@ -12,13 +12,13 @@ tags:
   - 江户川乱步
 ---
 
-> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.png" width="300" /></font>
+> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.webp" width="300" /></font>
 
 <br />
 
 民主与建设出版社的江户川乱步作品我买了四本，这一次读的是单本长篇小说《孤岛之鬼》：
 
-<img src="/images/the-demon-of-the-lonely-isle/book.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/book.webp" />
 
 这部小说写于 1929-1930 年，所以还算是乱步的巅峰期作品，里面对于悬念的铺垫符合主流悬疑小说的水准。而且还融入了许多乱步的特征元素，比如同性恋、双胞胎、迷宫等等。
 
@@ -44,7 +44,7 @@ tags:
 
 头一天晚上“我”还带着木崎出去吃饭，第二天她的母亲就发现她的心脏上被插入了一把小刀。此外还遗失了木崎的薪水袋和一罐巧克力——这罐巧克力本来是前一晚“我”买给她的。
 
-<img src="/images/the-demon-of-the-lonely-isle/1.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/1.webp" />
 
 这件命案的离奇之处在于，整间房屋可以说是一间密室，所有出口都只能从内部打开，因此木崎初代的母亲自然而然成为了第一嫌疑人。
 
@@ -64,7 +64,7 @@ tags:
 
 既然事情已经委托给深山木了，“我”便强撑着开始上班，但是心思还是在景泰蓝花瓶这个线索上。忽然，“我”想起了与之相关的线索。木崎家的邻居就是一家二手商店，里面就陈列着两个景泰蓝花瓶。
 
-<img src="/images/the-demon-of-the-lonely-isle/2.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/2.webp" />
 
 一下班，“我”就前去询问消息，但这两个花瓶已经卖掉了，一个就是在木崎被杀的当日，另一个前两天卖掉了。通过描述人物的长相，我得知，第二个花瓶正是储户道雄买走的。
 
@@ -72,7 +72,7 @@ tags:
 
 中午时分，深山木带着“我”前往海滨浴场，在沙滩上和四个不到 10 岁的小孩玩起了沙子。时间一步步靠近中午 12 点。正常来说，凶手不可能在大白天众目睽睽之下杀死一个人，但是事情就是这么发生了，过了 12 点，深山木埋在沙子下的胸口上，赫然插了一把小刀——他已经死了。
 
-<img src="/images/the-demon-of-the-lonely-isle/3.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/3.webp" />
 
 准点作案是很多侦探故事中凸显悬疑性的惯用手法。漫画柯南的故事中有许多类似的案例。
 
@@ -108,7 +108,7 @@ tags:
 
 储户打碎了石膏像，果然有东西，一件是之前木崎初代的族谱，另一件是一个记事本。
 
-<img src="/images/the-demon-of-the-lonely-isle/4.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/4.webp" />
 
 在族谱中，二人发现了一段似乎是藏宝谜语的文字，很有可能有人为了宝藏不惜各种手段来拿到这本族谱，不过一而再再而三地扑了个空。
 
@@ -136,7 +136,7 @@ tags:
 
 二人辗转多日才抵达那个叫做“岩屋岛”的地方。在搭载二人的小船靠近小岛时，路过了一处巨大的崖边洞穴，据船主说这里有魔鬼作祟，经常有人命丧于此。
 
-<img src="/images/the-demon-of-the-lonely-isle/5.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/5.webp" />
 
 二人登岛后，看到远处有一位老人在凝视他们。以上都是伏笔。
 
@@ -166,7 +166,7 @@ tags:
 
 枯井侧壁有一个洞口，二人准备了蜡烛绳索一类的工具，钻了进去。这是一处天然洞穴，内部岔路极多，二人不得不用绳子来记录来时的路线，以免迷路。
 
-<img src="/images/the-demon-of-the-lonely-isle/6.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/6.webp" />
 
 不过，很快他们就被困了，因为发现绳子松松垮垮的——有人在上面把绳子剪断了！好熟悉的味道，从现在开始，悬疑小说已经开始有了探险的味道。
 
@@ -224,7 +224,7 @@ tags:
 
 然后，阴差阳错，丈五郎找到了那笔宝藏，他此时正站在宝藏上唱歌，浑然不理在场的其他人——宝藏让他发疯了。
 
-<img src="/images/the-demon-of-the-lonely-isle/7.jpg" />
+<img src="/images/the-demon-of-the-lonely-isle/7.webp" />
 
 这之后，在储户的提醒下，“我”发现自己的头发已经花白了。原来是底下世界的一遭，让“我”在一夜之间愁白了头，这也呼应了本故事一开始的一处铺垫。
 
@@ -242,6 +242,6 @@ tags:
 
 这篇 16.5 万字的小说很适合来改编成电影，里面包含了足够多的引人入胜的悬念。最后，我来画一张能描绘故事中人物关系的图谱：
 
-<img src="/images/the-demon-of-the-lonely-isle/8.png" />
+<img src="/images/the-demon-of-the-lonely-isle/8.webp" />
 
 <font size=-1 color=lightgrey>（文中大部分图片采用 AI 生成）</font>

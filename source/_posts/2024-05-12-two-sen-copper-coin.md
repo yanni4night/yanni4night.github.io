@@ -12,7 +12,7 @@ tags:
   - 江户川乱步
 ---
 
-> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.png" width="300" /></font>
+> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.webp" width="300" /></font>
 
 <br />
 
@@ -20,7 +20,7 @@ tags:
 
 继续阅读乱步小说集《阴兽》中的《两分铜币》。
 
-<img src="/images/two-sen-copper-coin/book.png" />
+<img src="/images/two-sen-copper-coin/book.webp" />
 
 这部也是乱步的代表作，而且是密码类侦探小说的典型代表，可类比于爱伦·坡的《金甲虫》，事实上《两分铜币》就是受其影响下的产物。
 
@@ -44,7 +44,7 @@ tags:
 
 事后证明，那个所谓的记者是伪装的，他趁着房间内没人的时候偷偷溜进来，带走了皮箱。那为什么装钱的房间没有人看管呢？因为正当工厂修整大楼内饰，原来的薪资统计室无法使用，便临时使用会客室来替代，所有薪资统计员都以为事先安排好了值班，结果一窝蜂都去吃饭了。
 
-<img src="/images/two-sen-copper-coin/1.jpg" />
+<img src="/images/two-sen-copper-coin/1.webp" />
 
 显然那名盗贼事先已经有了万全的准备，他的容貌服饰大概率都是伪装的，警察一时也陷入了困境，找不到任何线索。钱虽然丢了，但是工厂不可能不发工资，因此又去银行取了一批钱。
 
@@ -55,7 +55,7 @@ tags:
 
 在典当了20元之后，“我”和松村武久违地去了趟澡堂，并且还下了馆子吃酒。这一日，“我”从澡堂回来，松村武突然问我放在桌子上的两分铜币是从哪里来的。
 
-<img src="/images/two-sen-copper-coin/2.jpg" />
+<img src="/images/two-sen-copper-coin/2.webp" />
 
 “我”答到是从饭馆隔壁的香烟铺找来的。他又问了更详细的信息，于是“我”把那家香烟铺的全部信息都说了出来。注意下面是铺垫和线索：
 
@@ -85,7 +85,7 @@ tags:
 
 现在，当务之急是解开密码，松村武尝试了几种可能的加密方式，甚至包括爱伦·坡《金甲虫》里面记录的方法，都无济于事，最后灵机一动，猜想这可能是用的盲文加密，于是叫来了一名盲人按摩师，向他请教盲文的破译。
 
-<img src="/images/two-sen-copper-coin/3.jpg" />
+<img src="/images/two-sen-copper-coin/3.webp" />
 
 最后，他解密出这样一句话：“自五轩町正直堂领取玩具钞领收人之名为大黑屋商店”。
 
@@ -104,7 +104,7 @@ tags:
 
 松村武高兴到发狂，开始盘算该怎么花这一笔钱。这时候“我”却突然泼了一盆凉水——哈哈大笑起来。
 
-<img src="/images/two-sen-copper-coin/4.jpg" />
+<img src="/images/two-sen-copper-coin/4.webp" />
 
 松村武看到“我”的反应很是诧异，于是“我”解释起这件事的缘由来。
 

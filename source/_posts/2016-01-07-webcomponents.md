@@ -172,7 +172,7 @@ $fooRank.next()
 
 它们都可以独立使用，但相互组合，更能实现优雅和高效的组件化。
 
-![](/images/webcomponents/webcomponents.png)
+![](/images/webcomponents/webcomponents.webp)
 
 ## Polyfill
 

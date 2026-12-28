@@ -10,7 +10,7 @@ tags:
   - 历史
 ---
 
-> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.png" width="300" /></font>
+> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.webp" width="300" /></font>
 
 <br />
 
@@ -18,7 +18,7 @@ tags:
 
 当时从网络上购此书完全是依照书名，并未对其内容做更多调研。近日研究，发现此书应是后人做的合集书目，并非吕思勉先生在世时就出版的独立图书。究其关系，本书包括“三国史话”和“三国史论”两部分，前者才是吕先生之独立书目《三国史话》，而后者应是出版社编辑收集的吕先生著作文章中关于三国历史的部分。合成一书，称之为“吕思勉说三国”，倒也贴切。
 
-<img src="/images/lv-simian-talks-about-the-three-kingdoms/book.jpg" />
+<img src="/images/lv-simian-talks-about-the-three-kingdoms/book.webp" />
 
 然后，从目录结构上，本书全由相对独立的文章构成，缺乏逻辑关联，更像是一部文集。特别是占绝大部分篇幅的“三国史论”部分，文章大量选自吕思勉的断代史著作《秦汉史》，几乎全为文言文，读起来就更为吃力了。
 

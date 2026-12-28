@@ -111,7 +111,7 @@ tags:
 
 ## 图例
 
-![Legend](/images/cssom/legend.jpg)
+![Legend](/images/cssom/legend.webp)
 
 如上图，假设黑色框代表浏览器，DOM结构为：
 
@@ -201,4 +201,4 @@ article {
 
 2018-02-23 补充：
 
-![Legend](/images/cssom/shot_spec.png)
+![Legend](/images/cssom/shot_spec.webp)

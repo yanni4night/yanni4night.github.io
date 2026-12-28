@@ -21,7 +21,7 @@ tags:
 
 我们知道，验证环形链表只需要快慢指针即可，但是在此基础上如何找到环的起始节点呢。
 
-<img src="/images/linked-list-cycle-ii/linked-list-cycle-ii.png" />
+<img src="/images/linked-list-cycle-ii/linked-list-cycle-ii.webp" />
 
 我们先假设环之前的节点数为 `X`，环中的节点数为 `Y`，既然快慢指针一定可以相会，那么在 K 步之后，慢指针的终点位置是
 

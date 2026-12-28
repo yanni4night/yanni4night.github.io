@@ -40,13 +40,13 @@ tags:
 
 测试 host 为 “google”、“www.google.com”、“10.11.202.231”。由子域名向父域名测试，因此前面的测试不会对后面的测试造成干扰。
 
-| UA/host                                                  | google                                            |                  www.google.com                   |                                       10.11.202.231 |
-| -------------------------------------------------------- | :------------------------------------------------ | :-----------------------------------------------: | --------------------------------------------------: |
-| Firefox(Mac/Windows/Android)                             | ![s.ff](/images/domain/s.ff.jpg)                  |         ![m.ff](/images/domain/m.ff.jpg)          |                  ![ip.ff](/images/domain/ip.ff.jpg) |
-| Safari(iOS/Mac/Windows)                                  | ![s.safari](/images/domain/s.ie8.jpg)             |       ![m.safari](/images/domain/m.ie6.jpg)       |          ![ip.safari](/images/domain/ip.safari.jpg) |
-| IE6~7                                                    | ![s.ie67](/images/domain/s.ie8.jpg)               |        ![m.ie67](/images/domain/m.ie6.jpg)        |               ![ip.ie67](/images/domain/ip.ie6.jpg) |
-| Chrome(Mac Windows)/IE8~10/Opera(presto内核 Mac/Windows) | ![s.chrome-ie810-opera](/images/domain/s.ie8.jpg) | ![m.chrome-ie810-opera](/images/domain/m.ie6.jpg) | ![ip.chrome-ie810-opera](/images/domain/ip.ie8.jpg) |
-| IE(WP8)                                                  | 无法打开                                          | ![m.chrome-ie810-opera](/images/domain/m.ie6.jpg) | ![ip.chrome-ie810-opera](/images/domain/ip.ie8.jpg) |
+| UA/host                                                  | google                                             |                   www.google.com                   |                                        10.11.202.231 |
+| -------------------------------------------------------- | :------------------------------------------------- | :------------------------------------------------: | ---------------------------------------------------: |
+| Firefox(Mac/Windows/Android)                             | ![s.ff](/images/domain/s.ff.webp)                  |         ![m.ff](/images/domain/m.ff.webp)          |                  ![ip.ff](/images/domain/ip.ff.webp) |
+| Safari(iOS/Mac/Windows)                                  | ![s.safari](/images/domain/s.ie8.webp)             |       ![m.safari](/images/domain/m.ie6.webp)       |          ![ip.safari](/images/domain/ip.safari.webp) |
+| IE6~7                                                    | ![s.ie67](/images/domain/s.ie8.webp)               |        ![m.ie67](/images/domain/m.ie6.webp)        |               ![ip.ie67](/images/domain/ip.ie6.webp) |
+| Chrome(Mac Windows)/IE8~10/Opera(presto内核 Mac/Windows) | ![s.chrome-ie810-opera](/images/domain/s.ie8.webp) | ![m.chrome-ie810-opera](/images/domain/m.ie6.webp) | ![ip.chrome-ie810-opera](/images/domain/ip.ie8.webp) |
+| IE(WP8)                                                  | 无法打开                                           | ![m.chrome-ie810-opera](/images/domain/m.ie6.webp) | ![ip.chrome-ie810-opera](/images/domain/ip.ie8.webp) |
 
 由上表可得出以下结论：
 

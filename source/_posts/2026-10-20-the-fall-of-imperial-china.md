@@ -13,7 +13,7 @@ tags:
 <img src="/images/the-fall-of-imperial-china/book.webp" width="600" />
 <center><font size=1>《中华帝国的衰落》民主与建设出版社</font></center>
 
-<img src="/images/the-fall-of-imperial-china/Frederic-Evans-Wakeman.jpg" width="200" />
+<img src="/images/the-fall-of-imperial-china/Frederic-Evans-Wakeman.webp" width="200" />
 <center><font size=1>魏斐德（1937-2006）</font></center>
 
 该书成书于 1975 年，是美国汉学家魏斐德的著作。如书名，内容主要是研究中国封建帝制的消亡过程，时间跨度从明代一直到近现代。全书共十一章，但从主题上可分为两部分：前四章偏社会结构，其中前三章介绍古代中国的三种重要角色——农民、士绅和商人，第四章剖析朝代更迭的循环；后七章则可以理解为按照时间线介绍了从明末到近现代的中国史。

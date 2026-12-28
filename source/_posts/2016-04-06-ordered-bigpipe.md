@@ -10,7 +10,7 @@ tags:
   - bigpipe
 ---
 
-![纪念此猫](/images/bigpipe/shenshen.jpg)
+![纪念此猫](/images/bigpipe/shenshen.webp)
 
 ## 概念
 

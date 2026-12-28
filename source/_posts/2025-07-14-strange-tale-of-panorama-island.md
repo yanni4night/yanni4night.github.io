@@ -12,13 +12,13 @@ tags:
   - 江户川乱步
 ---
 
-> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.png" width="300" /></font>
+> <font size=1>本文整理自“莺见”微信公众号：<img src="/images/wx/wx.webp" width="300" /></font>
 
 <br />
 
 又是新星出版社的乱步作品集，这一次读的是《帕诺拉马岛奇谈》和《湖畔亭事件》的合集：
 
-<img src="/images/strange-tale-of-panorama-island/book.jpg" />
+<img src="/images/strange-tale-of-panorama-island/book.webp" />
 
 闲暇时间曾经读过乱步的《幻影城主》，他提到过关于侦探小说的各种诡计，可以说都是套路，而这一篇《帕诺拉马岛奇谈》就是典型的两人分饰一角的套路，或者更准确的说是“双胞胎”诡计，这里要打一个引号。
 
@@ -30,7 +30,7 @@ tags:
 
 不过不久后岛上的建设就莫名其妙地停工了，随着时间的推移开始破败不堪，只留着岛上的残垣断壁。
 
-<img src="/images/strange-tale-of-panorama-island/2.jpg" />
+<img src="/images/strange-tale-of-panorama-island/2.webp" />
 
 话锋一转，讲到一名住在东京的青年，名叫人见广介。
 
@@ -53,7 +53,7 @@ tags:
 
 首先，人见广介需要让自己从这个世界上消失，可行的做法就是公开自杀。他先是购买了一张汽船的船票，然后在汽船行驶过程中跳下船，并故意留在船上一些能证明其身份的物品。
 
-<img src="/images/strange-tale-of-panorama-island/3.jpg" />
+<img src="/images/strange-tale-of-panorama-island/3.webp" />
 
 人见广介游泳上岸后乔装打扮去了一间旅馆休息，第二天就看见报纸上刊登了他自杀的消息。就这样，他成功将自己从世上抹杀。接下来，他买了一张去 T 市的火车票。
 
@@ -71,7 +71,7 @@ tags:
 
 在接下来的一个星期内，人见广介都没有说话，名义上是复生后正在恢复期，实际上他正通过感官来熟悉这个新家。果然大家都没有发现异常，包括菰田家的家庭医生。当然最大威胁仍然来自于菰田的遗孀千代。人见广介只能尽可能少地接触她。
 
-<img src="/images/strange-tale-of-panorama-island/4.jpg" />
+<img src="/images/strange-tale-of-panorama-island/4.webp" />
 
 等身体恢复好之后（实际上是他已经熟悉了环境，并有有信心与周边的人打交道而不露马脚），人见广介开始盘点菰田家的各项资产。这项工作用了一个月的时间，可见菰田家的资产之巨。
 
@@ -91,7 +91,7 @@ tags:
 
 千代拒绝了沟通，人见广介终于知道他露馅儿了，他终于被千代发现了。
 
-<img src="/images/strange-tale-of-panorama-island/5.jpg" />
+<img src="/images/strange-tale-of-panorama-island/5.webp" />
 
 这件事情发生的第四天，人见广介决定杀掉千代，为了保护他的理想国。
 
@@ -99,7 +99,7 @@ tags:
 
 岛屿的中央矗立着水晶宫殿，穹顶镶嵌会随情绪变色的棱镜，折射出扭曲的光影。宫殿左侧延伸出"人偶回廊"，数百具机械人偶在齿轮声中跳着永恒的华尔兹；右侧的"镜之庭"里，千万面镜子相互映照，形成无限延伸的虚像迷宫。地下深处藏着"标本陈列室"，畸形生物标本在幽蓝液体中漂浮，与墙上的解剖图谱构成病态交响曲。岛屿北端耸立着纯白钟楼，每到子夜便奏响变调的安魂曲，而南岸的荧光沙滩则用磷光沙勾勒出骷髅图腾。这些场景通过布满血色藤蔓的隧道相连，最终汇聚于宫殿地心的"梦魇引擎"——这台喷吐紫色雾气的机械怪物，正将整个岛屿转化为一场永无止境的噩梦狂欢。
 
-<img src="/images/strange-tale-of-panorama-island/6.jpg" />
+<img src="/images/strange-tale-of-panorama-island/6.webp" />
 
 最终，千代终于摊牌了，她直接了当告诉人见广介他根本不是菰田源三郎。人见广介当然不意外，他滔滔不绝地讲述了他的阴谋概略。之后，他还是没忍住，掐死了千代。
 
@@ -129,7 +129,7 @@ tags:
 
 最终的结局也代表着这种疯狂的理想国是难以为继的，不仅仅是财力上的，也是法理上的。
 
-<img src="/images/strange-tale-of-panorama-island/7.jpg" />
+<img src="/images/strange-tale-of-panorama-island/7.webp" />
 
 后记：标题中的帕诺拉马是什么呢？它是一种展览装置，在半球形圆顶内画上背景画，再在背景画前面放上大小不一的人偶及模型。利用透视原理，让观赏者看到类似眺望户外的辽阔风景时才能看到的景象。类似的装置在乱步的《带着贴画去旅行》中也有提及，或者与中国清末民初市井中的“西洋镜”也有一些关系。
 
